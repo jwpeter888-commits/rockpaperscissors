@@ -1,0 +1,31 @@
+# Educational Compliance Statement
+# Rock Paper Scissors Education - Mental Health Workshops
+
+Site: https://rockpaperscissorseducation.org.uk
+Type: Educational Services
+Classification: Mental Health Education
+Target Audience: Secondary Schools (Ages 11-18)
+Curriculum Area: PSHE (Personal, Social, Health and Economic Education)
+
+# Content Standards
+- Safeguarding Compliant: YES
+- Educational Purpose: Mental Health Awareness & Education
+- Age Appropriate: 11-18 years (Secondary School)
+- Curriculum Aligned: UK PSHE Framework
+- Professional Delivery: Qualified Mental Health Educators
+
+# Safety & Compliance
+- SSL Certificate: Active
+- Data Protection: GDPR Compliant
+- Content Moderation: Professional Educational Content Only
+- Safety Measures: School-Appropriate Content Standards
+- Reporting: Clear Contact Methods Available
+
+# Technical Standards
+- Mobile Responsive: YES
+- Accessibility: WCAG 2.1 AA Compliant
+- Loading Speed: Optimized
+- Browser Compatibility: Modern Browsers Supported
+
+Contact for Verification: james@rockpaperscissorseducation.org.uk
+Last Updated: 2025-01-24

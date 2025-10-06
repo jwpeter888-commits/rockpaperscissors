@@ -1,0 +1,10 @@
+project_id = "kiiekolblqriimjbgeel"
+
+[functions.send-enquiry-email]
+verify_jwt = false
+
+[functions.test-enquiry]
+verify_jwt = false
+
+[functions.debug-enquiry]
+verify_jwt = false

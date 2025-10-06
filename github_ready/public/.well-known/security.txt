@@ -1,0 +1,6 @@
+Contact: mailto:james@rockpaperscissorseducation.org.uk
+Expires: 2025-12-31T23:59:59.000Z
+Acknowledgments: https://rockpaperscissorseducation.org.uk/security
+Preferred-Languages: en
+Canonical: https://rockpaperscissorseducation.org.uk/.well-known/security.txt
+Policy: https://rockpaperscissorseducation.org.uk/security-policy
